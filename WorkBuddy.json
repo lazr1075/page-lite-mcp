@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "page_lite": {
+      "command": "D:\\Program Files\\nodejs\\node.exe",
+      "type": "stdio",
+      "disabled": false,
+      "args": [
+        "E:\\skill\\playwright-mcp\\page-lite.cjs",
+        "workbuddy"
+      ]
+    }
+  }
+}
